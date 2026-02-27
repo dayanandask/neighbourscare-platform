@@ -1,5 +1,5 @@
 {
-  "name": "neighbourscare-backend",
+  "name": "neighbourscare-platform",
   "version": "1.0.0",
   "description": "Backend for NeighboursCare Community Emergency Aid Platform",
   "main": "index.js",
@@ -7,7 +7,12 @@
     "start": "node index.js",
     "dev": "nodemon index.js"
   },
-  "keywords": ["emergency", "community", "aid", "realtime"],
+  "keywords": [
+    "emergency",
+    "community",
+    "aid",
+    "realtime"
+  ],
   "author": "Developer",
   "license": "MIT",
   "dependencies": {

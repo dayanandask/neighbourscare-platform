@@ -1,4 +1,4 @@
-# 🚨 NeighboursCare - Community Emergency Aid Platform
+# 🌐 NeighboursCare Platform - Community Emergency Services Solution
 
 A comprehensive full-stack emergency response platform that connects community members with volunteers during critical situations. Built with modern technologies to provide real-time incident reporting, volunteer matching, and emergency response coordination.
 
@@ -75,8 +75,8 @@ A comprehensive full-stack emergency response platform that connects community m
 
 1. **Clone the repository**
    ```bash
-   git clone <repository_url>
-   cd neighbourscare
+   git clone https://github.com/dayanandask/neighbourscare-platform.git
+   cd neighbourscare-platform
    ```
 
 2. **Backend Setup**
